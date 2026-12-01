@@ -19,7 +19,7 @@ class Game:
         pygame.init()
         pygame.display.set_caption('Iure Adventures')
         pygame.mixer.init()
-        self.music = MusicAudio("./media/sounds/background_music.mp3", volume=0.04)
+        self.music = MusicAudio("./media/sounds/background_music.mp3", volume=0.4)
         self.music.play()
         
         self.screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
